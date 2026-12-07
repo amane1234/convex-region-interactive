@@ -24,10 +24,6 @@ tools/
 examples/            예제 영역 (문제 그림, 대각선 띠, 마름모)
 ```
 
-## 온라인 저지에 제출하기
-
-[QOJ 7836](https://qoj.ac/problem/7836) 에 `solution/region_area.c`(C11) 또는 `solution/region_area.py`(Python 3)를 그대로 제출하면 됩니다. 제출 전에 아래 로컬 도구로 먼저 확인해 보는 것을 권합니다.
-
 ## 빠른 시작
 
 ```sh
